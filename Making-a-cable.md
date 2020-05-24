@@ -1,13 +1,13 @@
 ## Hardware
-Raspberry Pi RS232 Hat - https://www.pishop.us/product/serial-hat-rs232/
-Be careful if you pick a different hat, many utilize a SPI or I2C connection which will have different serial requirements.
-USB Screw terminal adapter - https://www.amazon.com/gp/product/B07JMBSSPW/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
-There are many variants of this adapter, you can use different ones including one that goes right to Micro-USB, however I am using this in combination with a longer cable that has a switch on it as I have to unscrew things to get where the Pi will be mounted. 
-USB switch cable - https://www.amazon.com/gp/product/B07T9BRNHW/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
-8-pin Molex Y cable (optional, if you use this, then utilize the female portion of the molex extension) - https://www.amazon.com/gp/product/B07B4779M2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1
-Molex extension (you will cut this in half) - https://www.amazon.com/gp/product/B000M802RG/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
-Serial cable screw terminals - https://www.amazon.com/gp/product/B000M802RG/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
-HighPi enclosure - https://www.amazon.com/gp/product/B016954T3I/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
+* Raspberry Pi RS232 Hat - https://www.pishop.us/product/serial-hat-rs232/
+** Be careful if you pick a different hat, many utilize a SPI or I2C connection which will have different serial requirements.
+* USB Screw terminal adapter - https://www.amazon.com/gp/product/B07JMBSSPW/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
+** There are many variants of this adapter, you can use different ones including one that goes right to Micro-USB, however I am using this in combination with a longer cable that has a switch on it as I have to unscrew things to get where the Pi will be mounted. 
+* USB switch cable - https://www.amazon.com/gp/product/B07T9BRNHW/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
+* 8-pin Molex Y cable (optional, if you use this, then utilize the female portion of the molex extension) - https://www.amazon.com/gp/product/B07B4779M2/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1
+* Molex extension (you will cut this in half) - https://www.amazon.com/gp/product/B000M802RG/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
+* Serial cable screw terminals - https://www.amazon.com/gp/product/B000M802RG/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
+* HighPi enclosure - https://www.amazon.com/gp/product/B016954T3I/ref=ppx_yo_dt_b_asin_title_o04_s00?ie=UTF8&psc=1
 
 To make a cable to connect your raspberry pi to your generator controller you will need a raspberry pi, a TTL to RS-232 level converter to change the serial port signals from the Pi from 3.3V to RS-232 voltage levels, wire, a molex connector, at least 2 molex pins and a crimping tool. The [Hardware Wiki Page](https://github.com/jgyates/genmon/wiki/Hardware) includes part numbers all of these items. If you are new to using crimp tools to create cable connectors, I would suggest [YouTube](YouTube.com) as a resource. There are many "How To" videos that should help with any learning curve. I searched on "Molex Crimping Tool" and found a few.
 
